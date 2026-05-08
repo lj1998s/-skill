@@ -1,3 +1,7 @@
+蒸馏自己 - 加入光荣的进化吧！
+li的skill，欢迎下载，和我对话！
+
+
 "与其蒸馏别人，不如蒸馏自己。欢迎加入数字永生！"
 
 License: MIT Python 3.9+ Claude Code AgentSkills
