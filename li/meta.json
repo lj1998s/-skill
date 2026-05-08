@@ -1,0 +1,22 @@
+{
+  "name": "li",
+  "slug": "li",
+  "created_at": "2026-05-08T12:00:00.000Z",
+  "updated_at": "2026-05-08T12:00:00.000Z",
+  "version": "v1",
+  "profile": {
+    "age": "28",
+    "occupation": "程序员",
+    "city": "武汉",
+    "gender": "male",
+    "mbti": "未知",
+    "zodiac": "白羊座"
+  },
+  "tags": {
+    "personality": ["脾气好", "追求完美", "犹豫", "外冷内热", "社恐"],
+    "lifestyle": ["健身", "旅游", "抽烟"]
+  },
+  "impression": "28岁武汉程序员，脾气很好但追求完美，做决定时会犹豫，难过时独自抽烟消化，生气时一言不发，空闲喜欢健身和旅游",
+  "memory_sources": [],
+  "corrections_count": 0
+}
